@@ -11,6 +11,11 @@ export type Project = {
   githubUrl: string;
   liveUrl: string;
   featured: boolean;
+  /** Optional badge shown on the card and case study, e.g. "TeddyTech product". */
+  status?: string;
+  /** Optional call-to-action link when there is no public repo or live site. */
+  demoUrl?: string;
+  demoLabel?: string;
   coverImage: string;
   screenshots: string[];
   features: string[];

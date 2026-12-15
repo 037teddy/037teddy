@@ -9,11 +9,11 @@ type ChatMessage = {
 };
 
 const suggestions = [
-  "What services do you offer?",
-  "Tell me about your projects",
-  "What's your experience?",
+  "What is Duka Mtaani?",
+  "Can Duka Mtaani work for my shop?",
+  "What services does TeddyTech offer?",
+  "Who founded TeddyTech?",
   "How can I contact you?",
-  "Can you build my app idea?",
 ];
 
 export default function ChatWidget() {
@@ -21,7 +21,7 @@ export default function ChatWidget() {
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       role: "assistant",
-      text: "Hi! I'm Teddy's assistant. Ask me anything about Teddy — his skills, projects, services, experience, or how to get in touch.",
+      text: "Hi! I'm the TeddyTech assistant. Ask me about Duka Mtaani, our services and projects, our founder Teddy Mbayaki, or how to get in touch.",
     },
   ]);
   const [input, setInput] = useState("");
@@ -163,11 +163,11 @@ export default function ChatWidget() {
             </div>
             <div style={{ flexGrow: 1, minWidth: 0 }}>
               <div style={{ fontSize: 14, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
-                Teddy Assistant
+                TeddyTech Assistant
                 <Sparkles size={13} />
               </div>
               <div style={{ fontSize: 11, opacity: 0.9 }}>
-                Ask me anything about Teddy
+                Ask about Duka Mtaani & TeddyTech
               </div>
             </div>
           </div>
@@ -289,7 +289,7 @@ export default function ChatWidget() {
             <input
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask about Teddy..."
+              placeholder="Ask about TeddyTech or Duka Mtaani..."
               style={{
                 flexGrow: 1,
                 padding: "10px 14px",

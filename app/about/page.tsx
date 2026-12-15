@@ -1,9 +1,17 @@
+import Link from "next/link";
 import { Code2, Cpu, Smartphone, Database } from "lucide-react";
 
 export const metadata = {
-  title: "About | Teddy Mbayaki",
-  description: "Learn about Teddy Mbayaki — software and mobile developer based in Nairobi, Kenya.",
+  title: "About | TeddyTech Organization",
+  description: "About TeddyTech Organization, the Nairobi software company behind Duka Mtaani, and its founder Teddy Mbayaki.",
 };
+
+const companyFacts = [
+  { label: "Founded by", value: "Teddy Mbayaki" },
+  { label: "Based in", value: "Nairobi, Kenya" },
+  { label: "Flagship product", value: "Duka Mtaani" },
+  { label: "We build", value: "Web, mobile, IoT & AI" },
+];
 
 const skills = {
   "Frontend & AI": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Vercel AI SDK", "Gemini", "Claude"],
@@ -15,6 +23,12 @@ const skills = {
 };
 
 const experience = [
+  {
+    role: "Founder & Lead Engineer",
+    company: "TeddyTech Organization",
+    period: "2026 – Present · Nairobi",
+    desc: "Founded TeddyTech to build software for Kenyan businesses. Leading the design and engineering of Duka Mtaani — a multi-tenant POS and business-management platform (NestJS, PostgreSQL, Next.js, Expo) with M-Pesa subscriptions — alongside client web, mobile and IoT projects.",
+  },
   {
     role: "Frontend & Backend AI Engineering Intern",
     company: "FlyRank AI",
@@ -44,6 +58,32 @@ export default function AboutPage() {
       }}
     >
       <div style={{ maxWidth: 1180, margin: "0 auto", padding: "clamp(56px, 9vw, 96px) clamp(16px, 5vw, 24px) clamp(64px, 10vw, 96px)" }}>
+        {/* The company */}
+        <section className="slide-up" style={{ marginBottom: "clamp(48px, 9vw, 80px)" }}>
+          <div style={{ display: "inline-flex", alignItems: "center", gap: 8, borderRadius: 999, padding: "8px 16px", fontSize: 12, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "#f3c45e", border: "1px solid rgba(231, 165, 31, 0.45)", background: "rgba(231, 165, 31, 0.08)", marginBottom: 20 }}>
+            <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#e7a51f", display: "inline-block" }} />
+            About TeddyTech
+          </div>
+          <h1 style={{ fontSize: "clamp(36px, 6vw, 64px)", fontWeight: 900, letterSpacing: "-0.05em", lineHeight: 0.98, margin: "0 0 20px", color: "#f5f5f5" }}>
+            Software built for
+            <span style={{ display: "block", color: "#e7a51f" }}>Kenyan businesses.</span>
+          </h1>
+          <p style={{ fontSize: "clamp(15px, 2vw, 18px)", color: "rgba(255,255,255,0.76)", lineHeight: 1.75, margin: "0 0 28px", maxWidth: 760 }}>
+            TeddyTech Organization is a Nairobi software company. We build our own products for the businesses around us — starting with{" "}
+            <Link href="/projects/duka-mtaani" style={{ color: "#f3c45e", fontWeight: 700 }}>Duka Mtaani</Link>, the point of sale and business manager for
+            Kenyan shops — and we design and deliver custom web, mobile, IoT and AI solutions for clients.
+          </p>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: 14 }}>
+            {companyFacts.map((f) => (
+              <div key={f.label} style={{ padding: "16px 18px", borderRadius: 14, border: "1px solid rgba(255,255,255,0.08)", background: "rgba(255,255,255,0.02)" }}>
+                <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: "rgba(255,247,232,0.5)", marginBottom: 6 }}>{f.label}</div>
+                <div style={{ fontSize: 16, fontWeight: 700, color: "#f5f5f5" }}>{f.value}</div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* The founder */}
         <div className="slide-up about-hero" style={{ marginBottom: "clamp(40px, 8vw, 64px)", display: "grid", gridTemplateColumns: "1.2fr 0.8fr", gap: 32, alignItems: "center" }}>
           <div>
             <div
@@ -64,23 +104,23 @@ export default function AboutPage() {
               }}
             >
               <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#e7a51f", display: "inline-block" }} />
-              About Me
+              The Founder
             </div>
-            <h1
+            <h2
               style={{
-                fontSize: "clamp(38px, 6vw, 68px)",
+                fontSize: "clamp(34px, 5vw, 56px)",
                 fontWeight: 900,
-                letterSpacing: "-0.06em",
-                lineHeight: 0.96,
+                letterSpacing: "-0.05em",
+                lineHeight: 0.98,
                 margin: "0 0 20px",
                 color: "#f5f5f5",
               }}
             >
-              Building software,
-              <span style={{ display: "block", color: "#e7a51f" }}>solving problems.</span>
-            </h1>
+              Teddy Mbayaki
+              <span style={{ display: "block", color: "#e7a51f", fontSize: "0.5em", letterSpacing: "-0.02em", marginTop: 10 }}>Founder &amp; Lead Engineer, TeddyTech Organization</span>
+            </h2>
             <p style={{ fontSize: "clamp(15px, 2vw, 18px)", color: "rgba(255,255,255,0.76)", lineHeight: 1.7, margin: 0 }}>
-              I&apos;m Teddy Mbayaki, a Software Engineer based in Nairobi, Kenya. I design and build scalable backend systems, APIs, and production frontend applications — with real LLM integrations, cloud-native architecture, and a focus on performance, accessibility, and clean code.
+              I&apos;m Teddy Mbayaki, founder of TeddyTech Organization and a Software Engineer based in Nairobi, Kenya. I design and build scalable backend systems, APIs, and production frontend applications — with real LLM integrations, cloud-native architecture, and a focus on performance, accessibility, and clean code.
             </p>
           </div>
 

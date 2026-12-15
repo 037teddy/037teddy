@@ -16,7 +16,7 @@ export default function ContactPage() {
                 Let&apos;s work together
               </h1>
               <p style={{ fontSize: "clamp(15px, 2vw, 18px)", color: "rgba(255,255,255,0.76)", lineHeight: 1.7, maxWidth: 520, margin: 0 }}>
-                Have a project in mind? Looking for a developer to join your team? Or just want to connect? Reach out and I&apos;ll respond within 24 hours.
+                Have a project in mind, want Duka Mtaani for your shop, or want to partner with TeddyTech? Reach out and we&apos;ll respond within 24 hours.
               </p>
             </div>
 
@@ -24,7 +24,7 @@ export default function ContactPage() {
               {[
                 { icon: <Mail size={20} />, label: "Email", value: "teddymbayaki@gmail.com", href: "mailto:teddymbayaki@gmail.com", desc: "Best for project inquiries" },
                 { icon: <MessageSquare size={20} />, label: "WhatsApp", value: "+254 7423 960 20", href: "https://wa.me/254742396020", desc: "Quick questions and follow-ups" },
-                { icon: <GitBranch size={20} />, label: "GitHub", value: "github.com/037teddy", href: "https://github.com/037teddy", desc: "View my code and projects" },
+                { icon: <GitBranch size={20} />, label: "GitHub", value: "github.com/037teddy", href: "https://github.com/037teddy", desc: "Our founder's code and projects" },
                 { icon: <Link2 size={20} />, label: "LinkedIn", value: "linkedin.com/in/teddy-ijaka-631a77412", href: "https://www.linkedin.com/in/teddy-ijaka-631a77412/", desc: "Professional network" },
               ].map((item) => (
                 <a
@@ -64,7 +64,7 @@ export default function ContactPage() {
                 <span style={{ fontSize: 13, fontWeight: 700, color: "#9ee7c8" }}>Currently Available</span>
               </div>
               <p style={{ fontSize: 13, color: "rgba(255,255,255,0.72)", lineHeight: 1.7, margin: 0 }}>
-                I&apos;m open to freelance projects, full-time opportunities, and technical collaborations. Based in Nairobi, Kenya — available for remote work worldwide.
+                TeddyTech Organization takes on client projects, partnerships and technical collaborations. Based in Nairobi, Kenya — working with clients worldwide.
               </p>
             </div>
           </div>

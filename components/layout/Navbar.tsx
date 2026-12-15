@@ -51,7 +51,7 @@ export default function Navbar() {
               color: "#f7f0f5",
             }}
           >
-            Teddy
+            Teddy<span style={{ color: "#e7a51f" }}>Tech</span>
             <span style={{ color: "#e7a51f" }}>.</span>
           </span>
         </Link>
@@ -203,7 +203,7 @@ export default function Navbar() {
               textAlign: "center",
             }}
           >
-            Contact Me
+            Contact Us
           </Link>
         </div>
       )}

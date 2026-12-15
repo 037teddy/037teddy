@@ -17,7 +17,7 @@ export default function ContactForm() {
     setStatus("submitting");
 
     const lines = [
-      "New project inquiry from teddy-portfolio.com:",
+      "New inquiry for TeddyTech Organization:",
       "",
       `Name: ${name}`,
       `Email: ${email}`,
@@ -47,7 +47,7 @@ export default function ContactForm() {
         </div>
         <h3 style={{ fontSize: "clamp(20px, 4vw, 24px)", fontWeight: 800, marginBottom: 8, color: "#f5f5f5" }}>Message Sent!</h3>
         <p style={{ fontSize: 14, color: "rgba(255,255,255,0.72)", lineHeight: 1.7, margin: "0 0 18px" }}>
-          WhatsApp should have opened with your details pre-filled. If it didn&apos;t, tap the button below to open it — then press <strong>Send</strong>. I&apos;ll get back to you within 24 hours.
+          WhatsApp should have opened with your details pre-filled. If it didn&apos;t, tap the button below to open it — then press <strong>Send</strong>. We&apos;ll get back to you within 24 hours.
         </p>
         <button onClick={() => setStatus("idle")} style={{ marginTop: 8, padding: "10px 18px", fontSize: 13, fontWeight: 700, borderRadius: 10, border: "1px solid rgba(255,255,255,0.12)", background: "rgba(255,255,255,0.04)", color: "#f5f5f5", cursor: "pointer" }}>
           Send another message
@@ -83,7 +83,7 @@ export default function ContactForm() {
       <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
         <label style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "rgba(255,255,255,0.5)" }}>Project Type</label>
         <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-          {["Mobile App", "Website", "Custom Project"].map((type) => {
+          {["Duka Mtaani", "Mobile App", "Website", "Custom Project"].map((type) => {
             const isSelected = projectType === type;
             return (
               <button key={type} type="button" onClick={() => setProjectType(type)} style={{ padding: "9px 14px", borderRadius: 10, border: isSelected ? "1px solid rgba(231,165,31,0.8)" : "1px solid rgba(255,255,255,0.08)", background: isSelected ? "rgba(231, 165, 31, 0.12)" : "rgba(255,255,255,0.03)", color: isSelected ? "#f3c45e" : "rgba(255,255,255,0.7)", fontSize: 12, fontWeight: 700, cursor: "pointer" }}>
@@ -96,7 +96,7 @@ export default function ContactForm() {
 
       <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
         <label style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "rgba(255,255,255,0.5)" }}>Project Details</label>
-        <textarea required value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Tell me a little about your project..." rows={5} style={{ width: "100%", resize: "vertical", minHeight: 120, padding: "12px 14px", borderRadius: 12, border: "1px solid rgba(255,255,255,0.08)", background: "rgba(255,255,255,0.03)", color: "#f5f5f5", fontSize: 14, outline: "none", fontFamily: "inherit" }} />
+        <textarea required value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Tell us a little about your project or shop..." rows={5} style={{ width: "100%", resize: "vertical", minHeight: 120, padding: "12px 14px", borderRadius: 12, border: "1px solid rgba(255,255,255,0.08)", background: "rgba(255,255,255,0.03)", color: "#f5f5f5", fontSize: 14, outline: "none", fontFamily: "inherit" }} />
       </div>
 
       <button type="submit" disabled={status === "submitting"} style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, padding: "14px 20px", borderRadius: 12, border: "none", background: "linear-gradient(135deg, #e7a51f, #b86f08)", color: "#1a1007", fontSize: 14, fontWeight: 800, cursor: status === "submitting" ? "wait" : "pointer", opacity: status === "submitting" ? 0.8 : 1, minHeight: 46, boxShadow: "0 16px 26px rgba(231,165,31,0.2)" }}>

@@ -33,7 +33,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           <img
             src={project.coverImage}
             alt={project.title}
-            style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", transition: "transform 0.35s ease" }}
+            style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "top left", transition: "transform 0.35s ease" }}
             onMouseEnter={(e) => {
               (e.target as HTMLImageElement).style.transform = "scale(1.06)";
             }}
@@ -52,6 +52,11 @@ export default function ProjectCard({ project }: { project: Project }) {
         {project.slug === "iot-blind-corner-detection" && (
           <div style={{ position: "absolute", bottom: 10, right: 10, background: "rgba(15, 23, 42, 0.8)", color: "#fff", fontSize: 10, fontWeight: 700, padding: "5px 8px", borderRadius: 8, display: "flex", alignItems: "center", gap: 4, zIndex: 2 }}>
             🎬 Video Demo
+          </div>
+        )}
+        {project.status && (
+          <div style={{ position: "absolute", top: 10, left: 10, background: "linear-gradient(135deg, #e7a51f, #b86f08)", color: "#1a1007", fontSize: 10, fontWeight: 800, letterSpacing: "0.04em", padding: "5px 9px", borderRadius: 8, zIndex: 2 }}>
+            ★ {project.status}
           </div>
         )}
       </div>

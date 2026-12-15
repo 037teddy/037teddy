@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const project = getProjectBySlug(slug);
   if (!project) return {};
   return {
-    title: `${project.title} | Teddy Mbayaki`,
+    title: `${project.title} | TeddyTech Organization`,
     description: project.shortDescription,
   };
 }
@@ -64,6 +64,12 @@ export default async function ProjectDetailPage({
           </span>
         ))}
       </div>
+
+      {project.status && (
+        <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "#f3c45e", marginBottom: 10 }}>
+          ★ {project.status}
+        </div>
+      )}
 
       {/* Title */}
       <h1
@@ -134,6 +140,27 @@ export default async function ProjectDetailPage({
             <ExternalLink size={15} /> Live Demo
           </a>
         )}
+        {project.demoUrl && (
+          <a
+            href={project.demoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 8,
+              padding: "10px 20px",
+              borderRadius: 8,
+              background: "linear-gradient(135deg, #e7a51f, #b86f08)",
+              color: "#1a1007",
+              fontSize: 14,
+              fontWeight: 700,
+              textDecoration: "none",
+            }}
+          >
+            <ExternalLink size={15} /> {project.demoLabel || "Request a demo"}
+          </a>
+        )}
       </div>
 
       {/* Cover media area */}
@@ -184,9 +211,26 @@ export default async function ProjectDetailPage({
               width: "100%",
               height: "100%",
               objectFit: "cover",
+              objectPosition: "top left",
             }}
           />
         </div>
+      )}
+
+      {/* Extra screens, when a project has more than its cover */}
+      {project.screenshots.length > 1 && (
+        <section style={{ marginBottom: 56 }}>
+          <h2 style={{ fontSize: 24, fontWeight: 700, letterSpacing: "-0.5px", marginBottom: 16, color: "var(--text)" }}>
+            Screens
+          </h2>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 16 }}>
+            {project.screenshots.map((src) => (
+              <a key={src} href={src} target="_blank" rel="noopener noreferrer" style={{ display: "block", borderRadius: 12, overflow: "hidden", border: "1px solid var(--border)" }}>
+                <img src={src} alt={`${project.title} screen`} loading="lazy" style={{ width: "100%", display: "block" }} />
+              </a>
+            ))}
+          </div>
+        </section>
       )}
 
       {/* Overview */}
@@ -403,7 +447,7 @@ export default async function ProjectDetailPage({
           Need something similar?
         </h3>
         <p style={{ fontSize: 15, color: "var(--text-muted)", marginBottom: 24 }}>
-          I design and build systems like this — from web and mobile apps to IoT dashboards.
+          TeddyTech designs and builds systems like this — from web and mobile apps to IoT dashboards.
           Let&apos;s talk about your project.
         </p>
         <Link

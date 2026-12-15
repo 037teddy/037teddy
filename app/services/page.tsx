@@ -2,8 +2,8 @@ import Link from "next/link";
 import { Globe, Smartphone, Cpu, BarChart3, ArrowRight } from "lucide-react";
 
 export const metadata = {
-  title: "Services | Teddy Mbayaki",
-  description: "Software development services by Teddy Mbayaki — web apps, mobile apps, IoT systems, and business tools.",
+  title: "Services | TeddyTech Organization",
+  description: "Software development services by TeddyTech Organization — web apps, mobile apps, IoT systems, and business tools.",
 };
 
 const services = [
@@ -11,7 +11,7 @@ const services = [
     icon: <Globe size={28} />,
     title: "Website Development",
     tagline: "Modern, fast, and professional websites",
-    desc: "I build responsive websites and landing pages optimized for speed, SEO, and conversions. From portfolio sites to full product landing pages — built with Next.js and Tailwind CSS.",
+    desc: "We build responsive websites and landing pages optimized for speed, SEO, and conversions. From portfolio sites to full product landing pages — built with Next.js and Tailwind CSS.",
     deliverables: [
       "Responsive design (mobile + desktop)",
       "SEO-optimized page structure",
@@ -63,8 +63,8 @@ const services = [
 
 const process = [
   { step: "01", title: "Discovery", desc: "We discuss your idea, goals, and requirements in detail." },
-  { step: "02", title: "Planning", desc: "I map out the system architecture, tech stack, and scope." },
-  { step: "03", title: "Development", desc: "I build the project with regular updates and check-ins." },
+  { step: "02", title: "Planning", desc: "We map out the system architecture, tech stack, and scope." },
+  { step: "03", title: "Development", desc: "We build the project with regular updates and check-ins." },
   { step: "04", title: "Delivery", desc: "You receive the finished product, deployed and ready to use." },
 ];
 
@@ -78,10 +78,10 @@ export default function ServicesPage() {
             Services
           </div>
           <h1 style={{ fontSize: "clamp(38px, 6vw, 72px)", fontWeight: 900, letterSpacing: "-0.06em", lineHeight: 0.96, margin: "0 0 16px", color: "#f5f5f5" }}>
-            What I Build
+            What We Build
           </h1>
           <p style={{ fontSize: "clamp(15px, 2vw, 18px)", color: "rgba(255,255,255,0.76)", lineHeight: 1.7, margin: 0 }}>
-            From simple websites to complex IoT systems, I take projects from idea to deployed product. Based in Nairobi, working with clients worldwide.
+            From simple websites to complex IoT systems, TeddyTech takes projects from idea to deployed product — the same way we build our own products like Duka Mtaani. Based in Nairobi, working with clients worldwide.
           </p>
         </div>
 
@@ -135,7 +135,7 @@ export default function ServicesPage() {
 
         <section className="slide-up" style={{ marginBottom: 60 }}>
           <h2 style={{ fontSize: "clamp(26px, 4vw, 38px)", fontWeight: 900, letterSpacing: "-0.05em", marginBottom: 24, color: "#f5f5f5", textAlign: "center" }}>
-            How I Work
+            How We Work
           </h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 18 }}>
             {process.map((p) => (
@@ -153,7 +153,7 @@ export default function ServicesPage() {
             Ready to start your project?
           </h3>
           <p style={{ fontSize: 16, color: "rgba(255,255,255,0.72)", maxWidth: 520, margin: "0 auto 26px", lineHeight: 1.7 }}>
-            Tell me what you&apos;re building and I&apos;ll get back to you within 24 hours.
+            Tell us what you&apos;re building and we&apos;ll get back to you within 24 hours.
           </p>
           <Link href="/contact" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "14px 30px", borderRadius: 12, background: "linear-gradient(135deg, #e7a51f, #b86f08)", color: "#1a1007", fontWeight: 800, fontSize: 16, textDecoration: "none", boxShadow: "0 16px 26px rgba(231,165,31,0.22)" }}>
             Get in Touch <ArrowRight size={16} />

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Zap, Smartphone, Globe, Cpu } from "lucide-react";
+import { ArrowRight, Zap, Smartphone, Globe, Cpu, Store, Wallet, ChartColumn, Boxes } from "lucide-react";
 import { getFeaturedProjects } from "@/data/projects";
 import ProjectCard from "@/components/projects/ProjectCard";
 
@@ -9,6 +9,13 @@ const skills = [
   "Next.js", "React", "TypeScript", "Python", "Flutter",
   "ESP32", "Firebase", "Tailwind CSS", "PHP", "MySQL",
   "Arduino", "Node.js", "Git", "Vercel",
+];
+
+const dukaHighlights = [
+  { icon: <Store size={20} />, title: "A till for every shop", desc: "Fast POS on the web, Android and iOS — dukas, mini-marts, chemists, butcheries, hardware and more." },
+  { icon: <Boxes size={20} />, title: "Stock that counts itself", desc: "Every sale, restock and return updates stock, with low-stock alerts and expiry tracking." },
+  { icon: <Wallet size={20} />, title: "Cash and M-Pesa apart", desc: "Know exactly what came in through M-Pesa and what's in the drawer, plus customer credit." },
+  { icon: <ChartColumn size={20} />, title: "Profit at a glance", desc: "Daily, weekly and monthly sales, expenses and profit for the owner, wherever they are." },
 ];
 
 const services = [
@@ -93,32 +100,32 @@ export default function HomePage() {
                 }}
               >
                 <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#e7a51f", display: "inline-block" }} />
-                Full-stack developer • frontend engineer • AI enthusiast
+                TeddyTech Organization • Nairobi, Kenya
               </div>
 
               <h1
                 style={{
-                  fontSize: "clamp(52px, 7vw, 118px)",
-                  lineHeight: 0.94,
-                  letterSpacing: "-0.06em",
+                  fontSize: "clamp(40px, 5.6vw, 84px)",
+                  lineHeight: 0.98,
+                  letterSpacing: "-0.05em",
                   fontWeight: 900,
                   color: "#f5f5f5",
                   margin: 0,
                 }}
               >
-                Hi, I&apos;m Teddy.
+                Software that runs Kenyan businesses.
               </h1>
 
               <h2
                 style={{
                   margin: "26px 0 18px",
-                  fontSize: "clamp(26px, 3vw, 40px)",
-                  lineHeight: 1.1,
+                  fontSize: "clamp(22px, 2.6vw, 34px)",
+                  lineHeight: 1.15,
                   fontWeight: 700,
                   color: "#e7a51f",
                 }}
               >
-                I build Modern Web Solutions
+                Home of Duka Mtaani
               </h2>
 
               <p
@@ -130,16 +137,16 @@ export default function HomePage() {
                   lineHeight: 1.7,
                 }}
               >
-                Building modern web experiences and intelligent applications with clean UI, scalable architecture, and AI-powered solutions.
+                TeddyTech Organization is a Nairobi software company founded by Teddy Mbayaki. We build our own products — starting with Duka Mtaani, the POS and business manager for Kenyan shops — and custom web, mobile and AI solutions for businesses.
               </p>
 
               <div className="mobile-hero-portrait">
-                <img src="/images/teddy.png" alt="Teddy Mbayaki" />
+                <img src="/images/projects/duka-mtaani-dashboard.png" alt="Duka Mtaani dashboard" />
               </div>
 
               <div className="hero-actions" style={{ display: "flex", flexWrap: "wrap", gap: 14, marginBottom: 26 }}>
                 <Link
-                  href="/projects"
+                  href="/projects/duka-mtaani"
                   style={{
                     display: "inline-flex",
                     alignItems: "center",
@@ -157,7 +164,7 @@ export default function HomePage() {
                   }}
                 >
                   <ArrowRight size={16} />
-                  View Projects
+                  Discover Duka Mtaani
                 </Link>
 
                 <Link
@@ -177,7 +184,7 @@ export default function HomePage() {
                     textDecoration: "none",
                   }}
                 >
-                  Contact Me
+                  Work With Us
                 </Link>
               </div>
 
@@ -198,17 +205,23 @@ export default function HomePage() {
               >
                 <img
                   className="hero-portrait"
-                  src="/images/teddy.png"
-                  alt="Teddy Mbayaki"
+                  src="/images/projects/duka-mtaani-dashboard.png"
+                  alt="Duka Mtaani dashboard showing today's sales, profit, cash and M-Pesa balances"
                   style={{
                     display: "block",
                     width: "100%",
-                    height: "min(72vh, 620px)",
+                    height: "auto",
+                    aspectRatio: "16 / 10",
                     objectFit: "cover",
-                    borderRadius: 24,
+                    objectPosition: "top left",
+                    borderRadius: 18,
                     border: "1px solid rgba(255,255,255,0.12)",
                   }}
                 />
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, padding: "12px 4px 2px", fontSize: 13, color: "rgba(255,247,232,0.75)" }}>
+                  <span><strong style={{ color: "#f3c45e" }}>Duka Mtaani</strong> · our flagship product</span>
+                  <Link href="/projects/duka-mtaani" style={{ color: "#f3c45e", textDecoration: "none", fontWeight: 700 }}>Learn more →</Link>
+                </div>
               </div>
             </div>
           </div>
@@ -257,6 +270,49 @@ export default function HomePage() {
           }
         `}</style>
       </div>
+
+      {/* Duka Mtaani spotlight */}
+      <section style={{ padding: "clamp(48px, 10vw, 96px) clamp(16px, 5vw, 24px)", maxWidth: 1100, margin: "0 auto", borderBottom: "1px solid var(--border)" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 420px), 1fr))", gap: "clamp(28px, 5vw, 48px)", alignItems: "center" }}>
+          <div>
+            <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: 2, color: "var(--accent)", textTransform: "uppercase", marginBottom: 10 }}>
+              Our flagship product
+            </div>
+            <h2 style={{ fontSize: "clamp(28px, 5vw, 44px)", fontWeight: 800, letterSpacing: "-1px", color: "var(--text)", margin: "0 0 14px" }}>
+              Duka Mtaani
+            </h2>
+            <p style={{ fontSize: 16, color: "var(--text-muted)", lineHeight: 1.75, margin: "0 0 26px" }}>
+              Business management and point of sale built for the shops on every Kenyan street. Sell, track stock, record cash and M-Pesa,
+              and see today&apos;s profit — from a phone or a computer.
+            </p>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 14, marginBottom: 28 }}>
+              {dukaHighlights.map((h) => (
+                <div key={h.title} style={{ padding: "16px 16px 14px", borderRadius: 14, border: "1px solid var(--border)", background: "rgba(255,255,255,0.03)" }}>
+                  <div style={{ color: "#f3c45e", marginBottom: 8 }}>{h.icon}</div>
+                  <div style={{ fontSize: 15, fontWeight: 700, color: "var(--text)", marginBottom: 4 }}>{h.title}</div>
+                  <div style={{ fontSize: 13, color: "var(--text-muted)", lineHeight: 1.6 }}>{h.desc}</div>
+                </div>
+              ))}
+            </div>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+              <Link href="/projects/duka-mtaani" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "13px 22px", borderRadius: 10, background: "linear-gradient(135deg, #e7a51f, #b86f08)", color: "#1a1007", fontWeight: 800, fontSize: 14, textDecoration: "none" }}>
+                See how it works <ArrowRight size={15} />
+              </Link>
+              <a
+                href={"https://wa.me/254742396020?text=" + encodeURIComponent("Hi TeddyTech, I'd like a demo of Duka Mtaani for my shop.")}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "13px 22px", borderRadius: 10, border: "1px solid rgba(255,255,255,0.2)", color: "#fff", fontWeight: 700, fontSize: 14, textDecoration: "none" }}
+              >
+                Request a demo
+              </a>
+            </div>
+          </div>
+          <Link href="/projects/duka-mtaani" style={{ display: "block", borderRadius: 18, overflow: "hidden", border: "1px solid rgba(255,255,255,0.12)", boxShadow: "0 25px 60px rgba(0,0,0,0.32)" }}>
+            <img src="/images/projects/duka-mtaani-pos.png" alt="Duka Mtaani point-of-sale till with a cart of groceries" style={{ display: "block", width: "100%" }} />
+          </Link>
+        </div>
+      </section>
 
       {/* Stats Section */}
       <section style={{ padding: "clamp(48px, 10vw, 96px) clamp(16px, 5vw, 24px)", maxWidth: 1100, margin: "0 auto", borderBottom: "1px solid var(--border)" }}>
@@ -479,7 +535,7 @@ export default function HomePage() {
                 animation: "fadeUp 0.8s ease forwards",
               }}
             >
-              What I Do
+              What We Do
             </div>
             <h2
               style={{
@@ -634,7 +690,7 @@ export default function HomePage() {
               lineHeight: 1.7,
             }}
           >
-            I&apos;m open to freelance projects, full-time roles, and collaborations.
+            TeddyTech takes on client projects and partnerships, and we&apos;re onboarding shops to Duka Mtaani.
             Let&apos;s build something great together.
           </p>
           <Link

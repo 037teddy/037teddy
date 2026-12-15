@@ -31,11 +31,11 @@ export default function Footer() {
                 marginBottom: 12,
               }}
             >
-              Teddy<span style={{ color: "var(--accent)" }}>.</span>
+              Teddy<span style={{ color: "var(--accent)" }}>Tech</span> Organization
             </div>
             <p style={{ fontSize: "clamp(13px, 2vw, 14px)", color: "var(--text-muted)", lineHeight: 1.6 }}>
-              Software & mobile developer based in Nairobi, Kenya. Building
-              useful products from idea to launch.
+              A Nairobi software company building products for Kenyan
+              businesses — home of Duka Mtaani. Founded by Teddy Mbayaki.
             </p>
           </div>
 
@@ -141,7 +141,7 @@ export default function Footer() {
           }}
         >
           <p style={{ fontSize: 12, color: "var(--text-dim)" }}>
-            © {new Date().getFullYear()} Teddy Mbayaki. All rights reserved.
+            © {new Date().getFullYear()} TeddyTech Organization. All rights reserved.
           </p>
           <p style={{ fontSize: 12, color: "var(--text-dim)" }}>
             Built with Next.js & Tailwind CSS

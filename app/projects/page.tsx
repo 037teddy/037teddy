@@ -2,8 +2,8 @@ import { projects } from "@/data/projects";
 import ProjectCard from "@/components/projects/ProjectCard";
 
 export const metadata = {
-  title: "Projects | Teddy Mbayaki",
-  description: "Software projects by Teddy Mbayaki — web apps, mobile apps, IoT systems, and business tools.",
+  title: "Projects | TeddyTech Organization",
+  description: "Products and client work by TeddyTech Organization — Duka Mtaani, web apps, mobile apps, IoT systems and business tools.",
 };
 
 export default function ProjectsPage() {

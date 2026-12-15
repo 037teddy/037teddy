@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { ExternalLink, Award, FileText } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Certificates | Teddy Mbayaki",
-  description: "Professional certificates earned by Teddy Mbayaki.",
+  title: "Founder Certificates | TeddyTech Organization",
+  description: "Professional certificates earned by Teddy Mbayaki, founder of TeddyTech Organization.",
 };
 
 const certificates = [

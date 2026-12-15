@@ -5,20 +5,23 @@ import Footer from "@/components/layout/Footer";
 import ChatWidget from "@/components/chat/ChatWidget";
 
 export const metadata: Metadata = {
-  title: "Teddy Mbayaki | Software & Mobile Developer",
+  title: "TeddyTech Organization | Software for Kenyan Businesses",
   description:
-    "Software and mobile developer based in Nairobi, Kenya. Building web apps, mobile apps, IoT systems, and custom software solutions.",
+    "TeddyTech Organization is a Nairobi software company founded by Teddy Mbayaki — makers of Duka Mtaani, the POS and business manager for Kenyan shops, and builders of web, mobile, IoT and AI solutions.",
   keywords: [
-    "software developer Kenya",
-    "mobile app developer Nairobi",
-    "web developer Kenya",
-    "Next.js developer",
+    "TeddyTech Organization",
+    "Duka Mtaani",
+    "POS system Kenya",
+    "shop management software Kenya",
+    "software company Nairobi",
+    "web and mobile app development Kenya",
   ],
   openGraph: {
-    title: "Teddy Mbayaki | Software & Mobile Developer",
+    title: "TeddyTech Organization | Software for Kenyan Businesses",
     description:
-      "Software and mobile developer based in Nairobi, Kenya. Building web apps, mobile apps, IoT systems.",
+      "Makers of Duka Mtaani, the POS and business manager for Kenyan shops. Web, mobile, IoT and AI solutions from Nairobi.",
     type: "website",
+    siteName: "TeddyTech Organization",
   },
 };
 
