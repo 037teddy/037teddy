@@ -22,16 +22,21 @@ export default function Footer() {
           className="sm:grid-cols-3 sm:gap-32"
         >
           {/* Brand */}
-          <div style={{ maxWidth: 280 }}>
+          <div style={{ maxWidth: 380 }}>
             <div
               style={{
                 fontSize: "clamp(16px, 5vw, 20px)",
                 fontWeight: 700,
                 letterSpacing: "-0.5px",
                 marginBottom: 12,
+                display: "flex",
+                alignItems: "center",
+                gap: 12,
               }}
             >
-              Teddy<span style={{ color: "var(--accent)" }}>Tech</span> Organization
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/teddytech-logo.png" alt="TeddyTech logo" width={64} height={64} style={{ width: 64, height: 64, borderRadius: "50%", flexShrink: 0 }} />
+              <span>Teddy<span style={{ color: "var(--accent)" }}>Tech</span> Organization</span>
             </div>
             <p style={{ fontSize: "clamp(13px, 2vw, 14px)", color: "var(--text-muted)", lineHeight: 1.6 }}>
               A Nairobi software company building products for Kenyan

@@ -42,7 +42,15 @@ export default function Navbar() {
           justifyContent: "space-between",
         }}
       >
-        <Link href="/" style={{ textDecoration: "none", minWidth: 0 }}>
+        <Link href="/" aria-label="TeddyTech Organization home" style={{ textDecoration: "none", minWidth: 0, display: "inline-flex", alignItems: "center", gap: 10 }}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/teddytech-mark.png"
+            alt=""
+            width={38}
+            height={38}
+            style={{ width: 38, height: 38, borderRadius: "50%", flexShrink: 0, boxShadow: "0 0 0 1px rgba(255,255,255,0.12)" }}
+          />
           <span
             style={{
               fontSize: "clamp(18px, 5vw, 24px)",
