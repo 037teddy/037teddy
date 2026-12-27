@@ -1,5 +1,6 @@
 import { Mail, GitBranch, MessageSquare, Link2, Phone } from "lucide-react";
 import ContactForm from "@/components/ui/ContactForm";
+import CopyButton from "@/components/ui/CopyButton";
 
 export default function ContactPage() {
   return (
@@ -29,34 +30,55 @@ export default function ContactPage() {
                 { icon: <GitBranch size={20} />, label: "GitHub", value: "github.com/037teddy", href: "https://github.com/037teddy", desc: "Our founder's code and projects" },
                 { icon: <Link2 size={20} />, label: "LinkedIn", value: "linkedin.com/in/teddy-ijaka-631a77412", href: "https://www.linkedin.com/in/teddy-ijaka-631a77412/", desc: "Professional network" },
               ].map((item) => (
-                <a
+                <div
                   key={item.label}
                   className="interactive-card"
-                  href={item.href}
-                  target={item.href.startsWith("http") ? "_blank" : undefined}
-                  rel="noopener noreferrer"
                   style={{
                     display: "flex",
+                    flexWrap: "wrap",
                     alignItems: "center",
-                    gap: 16,
+                    gap: 12,
                     padding: "clamp(12px, 3vw, 16px) clamp(16px, 4vw, 20px)",
                     borderRadius: 16,
                     border: "1px solid rgba(255,255,255,0.08)",
                     background: "rgba(255,255,255,0.02)",
-                    textDecoration: "none",
                     minHeight: 52,
                     transition: "all 0.25s ease",
                   }}
                 >
-                  <div style={{ width: 42, height: 42, borderRadius: 12, background: "rgba(255,77,184,0.12)", color: "#ff7ccd", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                    {item.icon}
-                  </div>
-                  <div style={{ flexGrow: 1 }}>
-                    <div style={{ fontSize: 10, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(255,255,255,0.48)", marginBottom: 2 }}>{item.label}</div>
-                    <div style={{ fontSize: 15, fontWeight: 600, color: "#f5f5f5" }}>{item.value}</div>
-                    <div style={{ fontSize: 12, color: "rgba(255,255,255,0.68)" }}>{item.desc}</div>
-                  </div>
-                </a>
+                  <a
+                    href={item.href}
+                    target={item.href.startsWith("http") ? "_blank" : undefined}
+                    rel="noopener noreferrer"
+                    style={{ display: "flex", alignItems: "center", gap: 16, flex: "1 1 240px", minWidth: 0, textDecoration: "none" }}
+                  >
+                    <div style={{ width: 42, height: 42, borderRadius: 12, background: "rgba(255,77,184,0.12)", color: "#ff7ccd", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                      {item.icon}
+                    </div>
+                    <div style={{ flexGrow: 1 }}>
+                      <div style={{ fontSize: 10, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(255,255,255,0.48)", marginBottom: 2 }}>{item.label}</div>
+                      <div style={{ fontSize: 15, fontWeight: 600, color: "#f5f5f5" }}>{item.value}</div>
+                      <div style={{ fontSize: 12, color: "rgba(255,255,255,0.68)" }}>{item.desc}</div>
+                    </div>
+                  </a>
+                  {/^(mailto|tel):/.test(item.href) && (
+                    <div style={{ display: "flex", gap: 8 }}>
+                      {item.href.startsWith("mailto:") && (
+                        <a
+                          className="contact-action"
+                          href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(item.value)}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`Write to ${item.value} in Gmail`}
+                        >
+                          <Mail size={14} />
+                          Open in Gmail
+                        </a>
+                      )}
+                      <CopyButton value={item.value} label={item.value} />
+                    </div>
+                  )}
+                </div>
               ))}
             </div>
 

@@ -360,3 +360,31 @@ button:active, a:active {
     gap: 16px !important;
   }
 }
+
+.contact-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(231, 165, 31, 0.45);
+  background: rgba(231, 165, 31, 0.08);
+  color: #f3c45e;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.contact-action:hover {
+  background: rgba(231, 165, 31, 0.2);
+}
+
+.contact-action:focus-visible {
+  outline: 2px solid #f3c45e;
+  outline-offset: 2px;
+}
