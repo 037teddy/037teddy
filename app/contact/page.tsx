@@ -1,4 +1,4 @@
-import { Mail, GitBranch, MessageSquare, Link2 } from "lucide-react";
+import { Mail, GitBranch, MessageSquare, Link2, Phone } from "lucide-react";
 import ContactForm from "@/components/ui/ContactForm";
 
 export default function ContactPage() {
@@ -22,8 +22,10 @@ export default function ContactPage() {
 
             <div style={{ display: "flex", flexDirection: "column", gap: 12, marginBottom: "clamp(24px, 6vw, 34px)" }}>
               {[
-                { icon: <Mail size={20} />, label: "Email", value: "teddymbayaki@gmail.com", href: "mailto:teddymbayaki@gmail.com", desc: "Best for project inquiries" },
-                { icon: <MessageSquare size={20} />, label: "WhatsApp", value: "+254 7423 960 20", href: "https://wa.me/254742396020", desc: "Quick questions and follow-ups" },
+                { icon: <Mail size={20} />, label: "Email", value: "founder@teddyxxl.site", href: "mailto:founder@teddyxxl.site", desc: "Best for project inquiries" },
+                { icon: <Mail size={20} />, label: "Alternative email", value: "teddymbayaki@gmail.com", href: "mailto:teddymbayaki@gmail.com", desc: "Reach our founder directly" },
+                { icon: <Phone size={20} />, label: "Call", value: "+254 745 889 971", href: "tel:+254745889971", desc: "Talk to us directly" },
+                { icon: <MessageSquare size={20} />, label: "WhatsApp", value: "+254 742 396 020", href: "https://wa.me/254742396020", desc: "Quick questions and follow-ups" },
                 { icon: <GitBranch size={20} />, label: "GitHub", value: "github.com/037teddy", href: "https://github.com/037teddy", desc: "Our founder's code and projects" },
                 { icon: <Link2 size={20} />, label: "LinkedIn", value: "linkedin.com/in/teddy-ijaka-631a77412", href: "https://www.linkedin.com/in/teddy-ijaka-631a77412/", desc: "Professional network" },
               ].map((item) => (

@@ -40,7 +40,9 @@ PROJECTS:
 ${PROJECT_FACTS}
 
 CONTACT:
-- Email: teddymbayaki@gmail.com
+- Email: founder@teddyxxl.site (organization email, give this one first)
+- Alternative email: teddymbayaki@gmail.com
+- Phone: +254 745 889 971
 - WhatsApp: +254 742 396 020 (https://wa.me/254742396020)
 - GitHub: https://github.com/037teddy
 - LinkedIn: https://www.linkedin.com/in/teddy-ijaka-631a77412/

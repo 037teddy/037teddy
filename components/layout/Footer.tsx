@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { GitBranch, Mail, Link2 } from "lucide-react";
+import { GitBranch, Mail, Link2, Phone } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -102,9 +102,14 @@ export default function Footer() {
                   icon: <GitBranch size={14} />,
                 },
                 {
-                  href: "mailto:teddymbayaki@gmail.com",
+                  href: "mailto:founder@teddyxxl.site",
                   label: "Email",
                   icon: <Mail size={14} />,
+                },
+                {
+                  href: "tel:+254745889971",
+                  label: "Call",
+                  icon: <Phone size={14} />,
                 },
                 {
                   href: "https://www.linkedin.com/in/teddy-ijaka-631a77412/",
@@ -115,7 +120,7 @@ export default function Footer() {
                 <a
                   key={l.href}
                   href={l.href}
-                  target="_blank"
+                  target={l.href.startsWith("http") ? "_blank" : undefined}
                   rel="noopener noreferrer"
                   style={{
                     display: "flex",
